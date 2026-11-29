@@ -14,7 +14,3 @@ open the folder as a vault in obsidian and start at `00 Home.md`
 - `Repos/` - readme from every repo the scripts came from
 
 every script has a link back to where it came from. obfuscated stuff isn't included, just listed
-
-## credit
-
-none of the scripts are mine, all credit goes to the original authors (linked on each note). most of them don't have a license so don't go reuploading them as your own
