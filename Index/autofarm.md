@@ -1,0 +1,44 @@
+# Feature: autofarm
+
+40 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · FOXTROXHACKS/Matcha
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[evadegui (XonistReal)]] — Evade · XonistReal/matchamentality
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[anime_piece.full (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · Osculord/BloxMatchaHub
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · XonistReal/matchamentality
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · tubbycatw-lang/matcha-mm2
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[00_core (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · Raizel122103/Domain
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[file (matchascriptz)]] — Anime Adventures · matchascriptz/Matcha-Hubs-Anime-Adventure
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · shystemcito/ForMatcha
+- [[docs (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[60_afq (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · cconstellation/MatchaScripts
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[AF_GUI (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[character_recovery_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[Event_AutoFarm (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[human_skills_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · FOXTROXHACKS/Matcha
+- [[10_ui (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[Arcane Loader (HeatRelax)]] — Boom Hood · HeatRelax/Matcha-Scripts
+- [[EggHunt_AF (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[portability_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[CrunchyButterEscape-WinAutofarm (FOXTROXHACKS)]] — Crunchy Butter Escape · FOXTROXHACKS/Matcha
+- [[AutoCollectEvent (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[DuelsFinalAF (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[autoexec (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[90_main (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece

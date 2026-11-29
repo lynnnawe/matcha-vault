@@ -1,0 +1,56 @@
+# Feature: mouse-input
+
+52 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[insui (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · WhyMayko/Matcha-Scripts
+- [[library (xposn)]] — UI Libraries · xposn/Matcha-UI
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · FOXTROXHACKS/Matcha
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[main (ultravibecoderxtfo)]] — Rivals · ultravibecoderxtfo/lolcatMatchaRivals
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · JLUND-1/NotDoneYet_BSS_Matcha.LuaVM
+- [[MatchaUI (shystemcito)]] — UI Libraries · shystemcito/ForMatcha
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[VantaUI (VantaHacker)]] — Universal & Misc · VantaHacker/VantaH-Matcha
+- [[loader (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[anime_piece.full (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · Osculord/BloxMatchaHub
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · XonistReal/matchamentality
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · tubbycatw-lang/matcha-mm2
+- [[Library (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[PeggleLib (PEGGLE)]] — UI Libraries · PEGGLE/PeggleUI
+- [[JDUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[00_core (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[Ui Library (HeatRelax)]] — UI Libraries · HeatRelax/Matcha-Scripts
+- [[AutoBard (Ryuu89)]] — Universal & Misc · Ryuu89/AutoBard
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[Fisch (Feit67)]] — Fisch · Feit67/Fisch
+- [[cold (peptise)]] — Gakuran · peptise/gakuran
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · Raizel122103/Domain
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[Cactuslib (GrodiCode)]] — UI Libraries · GrodiCode/MatchaUILIB
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 9tmr/chrome-hearts-ui
+- [[aincrad_ui (9tmr)]] — UI Libraries · 9tmr/aincrad-ui
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · swagmasterdanklordthe4th/basic-mtcha-anti
+- [[10_caps (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[KeepHaxx (zuxity)]] — UI Libraries · zuxity/Roblox-Matcha-LUAVM-Scripting-Library
+- [[00_boot (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[40_ui (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[stub (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[15_input (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[AutoRoll (HexaHubScripts)]] — Hunty Zombie · HexaHubScripts/MatchaScripts
+- [[AutoClicker (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
+- [[Click2UI (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
+- [[Click2Part (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
+- [[SimClick (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha

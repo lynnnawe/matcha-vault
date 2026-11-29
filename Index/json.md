@@ -1,0 +1,42 @@
+# Feature: json
+
+38 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[Library (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[insui (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · WhyMayko/Matcha-Scripts
+- [[library (xposn)]] — UI Libraries · xposn/Matcha-UI
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · FOXTROXHACKS/Matcha
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[main (ultravibecoderxtfo)]] — Rivals · ultravibecoderxtfo/lolcatMatchaRivals
+- [[MatchaUI (shystemcito)]] — UI Libraries · shystemcito/ForMatcha
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[loader (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[anime_piece.full (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · Osculord/BloxMatchaHub
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · CottonCandiii/MatchaUi
+- [[JDUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[Bedwars (rconsoIe2)]] — BedWars · rconsoIe2/MatchaLuauVM
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · holasoywawijon-prog/MatchaLib
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[05_uelib (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[SaveManager (NoctaliaLua)]] — Universal & Misc · NoctaliaLua/MatchaLib
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · AlphaDelta50/Scripts
+- [[ThemeManager (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[00_boot (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[SwangySaveManager (YoungSlaves)]] — Universal & Misc · YoungSlaves/matchaUI
+- [[Example (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[SwangyThemeManager (YoungSlaves)]] — Universal & Misc · YoungSlaves/matchaUI
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · Asianicky7777/matcha-spinbot
+- [[stub (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[SaveManager (GeorgeRoblox)]] — Universal & Misc · GeorgeRoblox/MatchaUILib
+- [[main (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[Client (IceOfDeath)]] — Universal & Misc · IceOfDeath/SoundModule
+- [[loader (adorablewhale)]] — Tools & Utilities · adorablewhale/insui
+- [[fischhub (adorablewhale)]] — Fisch · adorablewhale/fischhub
+- [[theo (mxciv)]] — Universal & Misc · mxciv/matcha-luau

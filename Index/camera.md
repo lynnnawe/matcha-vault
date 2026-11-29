@@ -1,0 +1,61 @@
+# Feature: camera
+
+57 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[Library (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[insui (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · WhyMayko/Matcha-Scripts
+- [[library (xposn)]] — UI Libraries · xposn/Matcha-UI
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · FOXTROXHACKS/Matcha
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[main (ultravibecoderxtfo)]] — Rivals · ultravibecoderxtfo/lolcatMatchaRivals
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · JLUND-1/NotDoneYet_BSS_Matcha.LuaVM
+- [[evadegui (XonistReal)]] — Evade · XonistReal/matchamentality
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[operation1 (XonistReal)]] — Universal & Misc · XonistReal/matchamentality
+- [[VantaUI (VantaHacker)]] — Universal & Misc · VantaHacker/VantaH-Matcha
+- [[loader (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · Osculord/BloxMatchaHub
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · XonistReal/matchamentality
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · tubbycatw-lang/matcha-mm2
+- [[Library (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · CottonCandiii/MatchaUi
+- [[JDUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[library (catowice)]] — UI Libraries · catowice/p
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[tsc_tab (kx5qz)]] — Universal & Misc · kx5qz/SRC-Ultimate-Script
+- [[AutoBard (Ryuu89)]] — Universal & Misc · Ryuu89/AutoBard
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[Bedwars (rconsoIe2)]] — BedWars · rconsoIe2/MatchaLuauVM
+- [[Fisch (Feit67)]] — Fisch · Feit67/Fisch
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · Dem0nCut/Matcha-Utility
+- [[Vfly (Aoruen)]] — Universal & Misc · Aoruen/Matcha-Scripts
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · PEGGLE/Bridger-Western
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 9tmr/chrome-hearts-ui
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · AlphaDelta50/Scripts
+- [[aincrad_ui (9tmr)]] — UI Libraries · 9tmr/aincrad-ui
+- [[doors (menunn)]] — Doors · menunn/MatchaScripts
+- [[10_caps (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[00_boot (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[Main (lec1e)]] — Dead Rails · lec1e/Matcha-Scripts
+- [[FireProximityPrompt (VantaHacker)]] — Universal & Misc · VantaHacker/VantaH-Matcha
+- [[20_move (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[script (Z1xed)]] — Unknown Threat · Z1xed/Unknown-Threat-ESP
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[tank-cheat-clean (InnerThoughtz-spec)]] — Tank game · InnerThoughtz-spec/rblx-scripts
+- [[stub (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · HeatRelax/Matcha-Scripts
+- [[mm2 (functlogist)]] — Murder Mystery 2 · functlogist/luau
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 1-u/Matcha-Roblox-Anti-AFK
+- [[15_input (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · cconstellation/MatchaScripts
+- [[Main (6Syrox6)]] — Emden · 6Syrox6/Emden-Roblox-Cheat-for-Matcha
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[config (menunn)]] — Doors · menunn/MatchaScripts
+- [[menu_centering_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm

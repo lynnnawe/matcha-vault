@@ -1,0 +1,1029 @@
+# Scripts by feature
+
+Detected by keyword/API usage, so treat as a hint, not a guarantee.
+
+## [[teleport]] (128)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · 2058 lines
+- [[PLGUI (functlogist)]] — Universal & Misc · 2056 lines
+- [[Library (GeorgeRoblox)]] — UI Libraries · 1875 lines
+- [[PeggleLib (PEGGLE)]] — UI Libraries · 1760 lines
+- [[matchalib (holasoywawijon-prog)]] — UI Libraries · 1755 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[library (catowice)]] — UI Libraries · 1572 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[tsc_tab (kx5qz)]] — Universal & Misc · 1374 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Ui Library (HeatRelax)]] — UI Libraries · 1257 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · 1081 lines
+- [[Fisch (Feit67)]] — Fisch · 1076 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[NovaUI (holasoywawijon-prog)]] — UI Libraries · 959 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[fire_elements-event (useraymi-afk)]] — Saber Simulator · 800 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 662 lines
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · 624 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[Cactuslib (GrodiCode)]] — UI Libraries · 588 lines
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · 570 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[Main (lec1e) 2]] — Universal & Misc · 558 lines
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · 545 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[doors (menunn)]] — Doors · 513 lines
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · 472 lines
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · 466 lines
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · 425 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[KeepHaxx (zuxity)]] — UI Libraries · 417 lines
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · 378 lines
+- [[Main (lec1e)]] — Dead Rails · 355 lines
+- [[file (matchascriptz)]] — Anime Adventures · 346 lines
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 337 lines
+- [[Example (NoctaliaLua)]] — UI Libraries · 332 lines
+- [[TweenService (shystemcito)]] — Tools & Utilities · 328 lines
+- [[20_move (sinnerk)]] — Run a Restaurant · 318 lines
+- [[40_ui (sinnerk)]] — Run a Restaurant · 310 lines
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · 304 lines
+- [[script (Z1xed)]] — Unknown Threat · 301 lines
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · 296 lines
+- [[NotificationModule (HeatRelax)]] — Universal & Misc · 281 lines
+- [[tank-cheat-clean (InnerThoughtz-spec)]] — Tank game · 278 lines
+- [[aha (mxciv)]] — Universal & Misc · 273 lines
+- [[AHA-R (mxciv)]] — Universal & Misc · 267 lines
+- [[MemoryExtended (GHDevsCheats)]] — Universal & Misc · 262 lines
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · 246 lines
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · 231 lines
+- [[SaveManager (GeorgeRoblox)]] — Universal & Misc · 222 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · 208 lines
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · 197 lines
+- [[example (Shoobie-code)]] — UI Libraries · 197 lines
+- [[DandysWorld (FOXTROXHACKS)]] — The Hollow · 189 lines
+- [[mm2 (functlogist)]] — Murder Mystery 2 · 189 lines
+- [[rbw4-ref (InnerThoughtz-spec)]] — RB World (basketball) · 186 lines
+- [[Autofarm (FOXTROXHACKS)]] — Evade · 179 lines
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 172 lines
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · 158 lines
+- [[TestAF (FOXTROXHACKS)]] — Evade · 152 lines
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · 149 lines
+- [[AF_GUI (FOXTROXHACKS)]] — Evade · 148 lines
+- [[main (Martinikaws)]] — MMV · 148 lines
+- [[Main (6Syrox6)]] — Emden · 140 lines
+- [[esp (mxciv)]] — UI Libraries · 140 lines
+- [[SurviveTheKiler_CandyAF (FOXTROXHACKS)]] — Survive the Killer · 137 lines
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · 134 lines
+- [[Distrito auto generador (FOXTROXHACKS)]] — Dead by Daylight-likes (VD) · 134 lines
+- [[Fallen_Node_ESP_v1.5 (FOXTROXHACKS)]] — Fallen · 133 lines
+- [[Event_AutoFarm (FOXTROXHACKS)]] — Evade · 120 lines
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · 114 lines
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · 112 lines
+- [[AOONI_Nightmare (FOXTROXHACKS)]] — The Hollow · 107 lines
+- [[99Nights (FOXTROXHACKS)]] — The Hollow · 100 lines
+- [[Fallen_Door_Puzzle_ESP (FOXTROXHACKS)]] — Fallen · 96 lines
+- [[Keycard_ESP (FOXTROXHACKS)]] — Fallen · 96 lines
+- [[sonoria (FOXTROXHACKS)]] — The Hollow · 96 lines
+- [[EpstAnti-Afk (shystemcito)]] — Tools & Utilities · 91 lines
+- [[EggHunt_AF (FOXTROXHACKS)]] — Duels · 86 lines
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[config (menunn)]] — Doors · 84 lines
+- [[register_utility_usage (PEGGLE)]] — Tools & Utilities · 80 lines
+- [[portability_test (malachai-build)]] — Attack on Titan Revolution · 75 lines
+- [[BananaEats (FOXTROXHACKS)]] — The Hollow · 69 lines
+- [[BeeTracker (FOXTROXHACKS)]] — Evade · 62 lines
+- [[CrunchyButterEscape-WinAutofarm (FOXTROXHACKS)]] — Crunchy Butter Escape · 59 lines
+- [[PayloadHelper (HexaHubScripts)]] — Hunty Zombie · 59 lines
+- [[AutoCollectEvent (FOXTROXHACKS)]] — Duels · 58 lines
+- [[DuelsFinalAF (FOXTROXHACKS)]] — Duels · 57 lines
+- [[CatNPCAF (FOXTROXHACKS)]] — Evade · 54 lines
+- [[refill_station_test (malachai-build)]] — Attack on Titan Revolution · 51 lines
+- [[ObbyComplete (functlogist)]] — Universal & Misc · 50 lines
+- [[LupenAF (FOXTROXHACKS)]] — Evade · 47 lines
+- [[menu_centering_test (malachai-build)]] — Attack on Titan Revolution · 46 lines
+- [[HUNTED (FOXTROXHACKS)]] — The Hollow · 42 lines
+- [[Auto_Collect (FOXTROXHACKS)]] — Universal & Misc · 28 lines
+- [[keyboardescape (FOXTROXHACKS)]] — The Hollow · 24 lines
+- [[platfomr (FOXTROXHACKS)]] — Universal & Misc · 17 lines
+
+## [[notify]] (104)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[Library (GeorgeRoblox)]] — UI Libraries · 1875 lines
+- [[matchalib (holasoywawijon-prog)]] — UI Libraries · 1755 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[tsc_tab (kx5qz)]] — Universal & Misc · 1374 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Ui Library (HeatRelax)]] — UI Libraries · 1257 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[cold (peptise)]] — Gakuran · 1070 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[NovaUI (holasoywawijon-prog)]] — UI Libraries · 959 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[fire_elements-event (useraymi-afk)]] — Saber Simulator · 800 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 662 lines
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · 609 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[Cactuslib (GrodiCode)]] — UI Libraries · 588 lines
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · 570 lines
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · 562 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[Main (lec1e) 2]] — Universal & Misc · 558 lines
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · 545 lines
+- [[SaveManager (NoctaliaLua)]] — Universal & Misc · 537 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[doors (menunn)]] — Doors · 513 lines
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · 474 lines
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · 472 lines
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · 466 lines
+- [[ThemeManager (NoctaliaLua)]] — UI Libraries · 455 lines
+- [[KeepHaxx (zuxity)]] — UI Libraries · 417 lines
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · 391 lines
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · 378 lines
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · 376 lines
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · 370 lines
+- [[SwangySaveManager (YoungSlaves)]] — Universal & Misc · 355 lines
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · 339 lines
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 337 lines
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · 336 lines
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · 330 lines
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · 329 lines
+- [[SwangyThemeManager (YoungSlaves)]] — Universal & Misc · 306 lines
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · 304 lines
+- [[DumpTestv1 (FOXTROXHACKS)]] — Tools & Utilities · 288 lines
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · 281 lines
+- [[TabService (shystemcito)]] — Tools & Utilities · 279 lines
+- [[AHA-R (mxciv)]] — Universal & Misc · 267 lines
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · 251 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[docs (spook-py)]] — UI Libraries · 247 lines
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · 231 lines
+- [[60_main (sinnerk)]] — Run a Restaurant · 229 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 205 lines
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · 197 lines
+- [[example (Shoobie-code)]] — UI Libraries · 197 lines
+- [[example (9tmr)]] — UI Libraries · 190 lines
+- [[example (9tmr) 2]] — UI Libraries · 190 lines
+- [[DandysWorld (FOXTROXHACKS)]] — The Hollow · 189 lines
+- [[Autofarm (FOXTROXHACKS)]] — Evade · 179 lines
+- [[FSSHaxx (zuxity)]] — UI Libraries · 149 lines
+- [[AF_GUI (FOXTROXHACKS)]] — Evade · 148 lines
+- [[Main (6Syrox6)]] — Emden · 140 lines
+- [[SurviveTheKiler_CandyAF (FOXTROXHACKS)]] — Survive the Killer · 137 lines
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · 134 lines
+- [[FFlagLoaderHARDCODED (notdqz)]] — Tools & Utilities · 124 lines
+- [[ui (menunn)]] — Doors · 117 lines
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · 114 lines
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · 112 lines
+- [[AOONI_Nightmare (FOXTROXHACKS)]] — The Hollow · 107 lines
+- [[99Nights (FOXTROXHACKS)]] — The Hollow · 100 lines
+- [[10_ui (malachai-build)]] — Anime Piece · 100 lines
+- [[sonoria (FOXTROXHACKS)]] — The Hollow · 96 lines
+- [[EggHunt_AF (FOXTROXHACKS)]] — Duels · 86 lines
+- [[config (menunn)]] — Doors · 84 lines
+- [[BeeTracker (FOXTROXHACKS)]] — Evade · 62 lines
+- [[CrunchyButterEscape-WinAutofarm (FOXTROXHACKS)]] — Crunchy Butter Escape · 59 lines
+- [[AutoCollectEvent (FOXTROXHACKS)]] — Duels · 58 lines
+- [[DuelsFinalAF (FOXTROXHACKS)]] — Duels · 57 lines
+- [[AntiFling (shystemcito)]] — Tools & Utilities · 57 lines
+- [[main (menunn)]] — Doors · 51 lines
+- [[proximity (mxciv)]] — Universal & Misc · 34 lines
+- [[Fallen_Mod_Detector (FOXTROXHACKS)]] — Fallen · 29 lines
+- [[90_main (malachai-build)]] — Anime Piece · 12 lines
+
+## [[ui-library]] (91)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · 2058 lines
+- [[PLGUI (functlogist)]] — Universal & Misc · 2056 lines
+- [[Library (GeorgeRoblox)]] — UI Libraries · 1875 lines
+- [[matchalib (holasoywawijon-prog)]] — UI Libraries · 1755 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[library (catowice)]] — UI Libraries · 1572 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[tsc_tab (kx5qz)]] — Universal & Misc · 1374 lines
+- [[Ui Library (HeatRelax)]] — UI Libraries · 1257 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · 1081 lines
+- [[Fisch (Feit67)]] — Fisch · 1076 lines
+- [[cold (peptise)]] — Gakuran · 1070 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[NovaUI (holasoywawijon-prog)]] — UI Libraries · 959 lines
+- [[fire_elements-event (useraymi-afk)]] — Saber Simulator · 800 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · 624 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[Cactuslib (GrodiCode)]] — UI Libraries · 588 lines
+- [[05_uelib (malachai-build)]] — Anime Piece · 582 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[Main (lec1e) 2]] — Universal & Misc · 558 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[doors (menunn)]] — Doors · 513 lines
+- [[ThemeManager (NoctaliaLua)]] — UI Libraries · 455 lines
+- [[KeepHaxx (zuxity)]] — UI Libraries · 417 lines
+- [[Main (lec1e)]] — Dead Rails · 355 lines
+- [[Example (NoctaliaLua)]] — UI Libraries · 332 lines
+- [[40_ui (sinnerk)]] — Run a Restaurant · 310 lines
+- [[script (Z1xed)]] — Unknown Threat · 301 lines
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · 296 lines
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · 281 lines
+- [[TabService (shystemcito)]] — Tools & Utilities · 279 lines
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · 251 lines
+- [[docs (spook-py)]] — UI Libraries · 247 lines
+- [[60_main (sinnerk)]] — Run a Restaurant · 229 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[demo (xposn)]] — UI Libraries · 210 lines
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · 208 lines
+- [[example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 205 lines
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · 197 lines
+- [[example (Shoobie-code)]] — UI Libraries · 197 lines
+- [[example (9tmr)]] — UI Libraries · 190 lines
+- [[example (9tmr) 2]] — UI Libraries · 190 lines
+- [[FF3_Ball_Tracker (AlphaDelta50)]] — Universal & Misc · 189 lines
+- [[DandysWorld (FOXTROXHACKS)]] — The Hollow · 189 lines
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · 149 lines
+- [[FSSHaxx (zuxity)]] — UI Libraries · 149 lines
+- [[AF_GUI (FOXTROXHACKS)]] — Evade · 148 lines
+- [[Main (6Syrox6)]] — Emden · 140 lines
+- [[SurviveTheKiler_CandyAF (FOXTROXHACKS)]] — Survive the Killer · 137 lines
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · 134 lines
+- [[ui (menunn)]] — Doors · 117 lines
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · 114 lines
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · 112 lines
+- [[AOONI_Nightmare (FOXTROXHACKS)]] — The Hollow · 107 lines
+- [[99Nights (FOXTROXHACKS)]] — The Hollow · 100 lines
+- [[10_ui (malachai-build)]] — Anime Piece · 100 lines
+- [[sonoria (FOXTROXHACKS)]] — The Hollow · 96 lines
+- [[fischhub (adorablewhale)]] — Fisch · 85 lines
+- [[CrunchyButterEscape-WinAutofarm (FOXTROXHACKS)]] — Crunchy Butter Escape · 59 lines
+- [[AutoCollectEvent (FOXTROXHACKS)]] — Duels · 58 lines
+- [[DuelsFinalAF (FOXTROXHACKS)]] — Duels · 57 lines
+- [[AntiFling (shystemcito)]] — Tools & Utilities · 57 lines
+- [[chicken_farm (GHDevsCheats)]] — Universal & Misc · 30 lines
+
+## [[esp]] (88)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[PLGUI (functlogist)]] — Universal & Misc · 2056 lines
+- [[PeggleLib (PEGGLE)]] — UI Libraries · 1760 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[library (catowice)]] — UI Libraries · 1572 lines
+- [[tsc_tab (kx5qz)]] — Universal & Misc · 1374 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Ui Library (HeatRelax)]] — UI Libraries · 1257 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 662 lines
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · 624 lines
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · 609 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[Cactuslib (GrodiCode)]] — UI Libraries · 588 lines
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · 570 lines
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · 562 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · 545 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[doors (menunn)]] — Doors · 513 lines
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · 474 lines
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · 472 lines
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · 466 lines
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · 425 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · 391 lines
+- [[00_boot (sinnerk)]] — Run a Restaurant · 381 lines
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · 378 lines
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · 376 lines
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · 370 lines
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · 339 lines
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 337 lines
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · 336 lines
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · 330 lines
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · 329 lines
+- [[20_move (sinnerk)]] — Run a Restaurant · 318 lines
+- [[40_ui (sinnerk)]] — Run a Restaurant · 310 lines
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · 304 lines
+- [[script (Z1xed)]] — Unknown Threat · 301 lines
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · 296 lines
+- [[NotificationModule (HeatRelax)]] — Universal & Misc · 281 lines
+- [[tank-cheat-clean (InnerThoughtz-spec)]] — Tank game · 278 lines
+- [[aha (mxciv)]] — Universal & Misc · 273 lines
+- [[AHA-R (mxciv)]] — Universal & Misc · 267 lines
+- [[MemoryExtended (GHDevsCheats)]] — Universal & Misc · 262 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · 208 lines
+- [[FF3_Ball_Tracker (AlphaDelta50)]] — Universal & Misc · 189 lines
+- [[mm2 (functlogist)]] — Murder Mystery 2 · 189 lines
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 172 lines
+- [[15_input (sinnerk)]] — Run a Restaurant · 169 lines
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · 158 lines
+- [[main (Martinikaws)]] — MMV · 148 lines
+- [[Main (6Syrox6)]] — Emden · 140 lines
+- [[esp (mxciv)]] — UI Libraries · 140 lines
+- [[Distrito auto generador (FOXTROXHACKS)]] — Dead by Daylight-likes (VD) · 134 lines
+- [[Fallen_Node_ESP_v1.5 (FOXTROXHACKS)]] — Fallen · 133 lines
+- [[Fallen_Door_Puzzle_ESP (FOXTROXHACKS)]] — Fallen · 96 lines
+- [[Keycard_ESP (FOXTROXHACKS)]] — Fallen · 96 lines
+- [[EpstAnti-Afk (shystemcito)]] — Tools & Utilities · 91 lines
+- [[config (menunn)]] — Doors · 84 lines
+- [[register_utility_usage (PEGGLE)]] — Tools & Utilities · 80 lines
+- [[Click2Part (FOXTROXHACKS)]] — Universal & Misc · 49 lines
+
+## [[keybinds]] (84)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[PLGUI (functlogist)]] — Universal & Misc · 2056 lines
+- [[PeggleLib (PEGGLE)]] — UI Libraries · 1760 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[library (catowice)]] — UI Libraries · 1572 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Ui Library (HeatRelax)]] — UI Libraries · 1257 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Fisch (Feit67)]] — Fisch · 1076 lines
+- [[cold (peptise)]] — Gakuran · 1070 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 662 lines
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · 624 lines
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · 609 lines
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · 570 lines
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · 562 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · 545 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · 474 lines
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · 472 lines
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · 466 lines
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · 425 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · 391 lines
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · 378 lines
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · 376 lines
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · 370 lines
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · 339 lines
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 337 lines
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · 336 lines
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · 330 lines
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · 329 lines
+- [[40_ui (sinnerk)]] — Run a Restaurant · 310 lines
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · 304 lines
+- [[12_keymap (sinnerk)]] — Run a Restaurant · 252 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · 246 lines
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · 208 lines
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · 197 lines
+- [[DandysWorld (FOXTROXHACKS)]] — The Hollow · 189 lines
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 172 lines
+- [[15_input (sinnerk)]] — Run a Restaurant · 169 lines
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · 149 lines
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · 134 lines
+- [[Distrito auto generador (FOXTROXHACKS)]] — Dead by Daylight-likes (VD) · 134 lines
+- [[character_recovery_test (malachai-build)]] — Attack on Titan Revolution · 126 lines
+- [[human_skills_test (malachai-build)]] — Attack on Titan Revolution · 117 lines
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · 114 lines
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · 112 lines
+- [[AOONI_Nightmare (FOXTROXHACKS)]] — The Hollow · 107 lines
+- [[grab_escape_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[AutoClicker (FOXTROXHACKS)]] — Universal & Misc · 56 lines
+- [[retry_screen_test (malachai-build)]] — Attack on Titan Revolution · 56 lines
+- [[Click2UI (FOXTROXHACKS)]] — Universal & Misc · 50 lines
+- [[Click2Part (FOXTROXHACKS)]] — Universal & Misc · 49 lines
+
+## [[http]] (84)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · 2058 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · 1081 lines
+- [[cold (peptise)]] — Gakuran · 1070 lines
+- [[NovaUI (holasoywawijon-prog)]] — UI Libraries · 959 lines
+- [[fire_elements-event (useraymi-afk)]] — Saber Simulator · 800 lines
+- [[Tween_Service (FOXTROXHACKS)]] — Universal & Misc · 724 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 662 lines
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · 609 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[05_uelib (malachai-build)]] — Anime Piece · 582 lines
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · 570 lines
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · 562 lines
+- [[Main (lec1e) 2]] — Universal & Misc · 558 lines
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · 545 lines
+- [[doors (menunn)]] — Doors · 513 lines
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · 474 lines
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · 472 lines
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · 466 lines
+- [[Raycaster (NovexxDev)]] — Universal & Misc · 460 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[KeepHaxx (zuxity)]] — UI Libraries · 417 lines
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · 391 lines
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · 378 lines
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · 376 lines
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · 370 lines
+- [[Main (lec1e)]] — Dead Rails · 355 lines
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · 339 lines
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 337 lines
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · 336 lines
+- [[Example (NoctaliaLua)]] — UI Libraries · 332 lines
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · 330 lines
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · 329 lines
+- [[script (Z1xed)]] — Unknown Threat · 301 lines
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · 296 lines
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · 281 lines
+- [[MemoryExtended (GHDevsCheats)]] — Universal & Misc · 262 lines
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · 251 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[docs (spook-py)]] — UI Libraries · 247 lines
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · 231 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[demo (xposn)]] — UI Libraries · 210 lines
+- [[main (rconsoIe2)]] — Universal & Misc · 207 lines
+- [[example (Shoobie-code)]] — UI Libraries · 197 lines
+- [[loader (malachai-build)]] — Anime Piece · 159 lines
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · 149 lines
+- [[FSSHaxx (zuxity)]] — UI Libraries · 149 lines
+- [[Distrito auto generador (FOXTROXHACKS)]] — Dead by Daylight-likes (VD) · 134 lines
+- [[FFlagLoaderHARDCODED (notdqz)]] — Tools & Utilities · 124 lines
+- [[Client (IceOfDeath)]] — Universal & Misc · 98 lines
+- [[Arcane Loader (HeatRelax)]] — Boom Hood · 96 lines
+- [[loader (adorablewhale)]] — Tools & Utilities · 90 lines
+- [[fischhub (adorablewhale)]] — Fisch · 85 lines
+- [[register_utility_usage (PEGGLE)]] — Tools & Utilities · 80 lines
+- [[portability_test (malachai-build)]] — Attack on Titan Revolution · 75 lines
+- [[lobby_entrypoint_test (malachai-build)]] — Attack on Titan Revolution · 63 lines
+- [[PayloadHelper (HexaHubScripts)]] — Hunty Zombie · 59 lines
+- [[AntiFling (shystemcito)]] — Tools & Utilities · 57 lines
+- [[main (menunn)]] — Doors · 51 lines
+- [[Loader (shystemcito)]] — Tools & Utilities · 39 lines
+- [[Main (matchascriptz)]] — Anime Adventures · 38 lines
+- [[proximity (mxciv)]] — Universal & Misc · 34 lines
+- [[Fallen_Mod_Detector (FOXTROXHACKS)]] — Fallen · 29 lines
+- [[autoexec (malachai-build)]] — Attack on Titan Revolution · 27 lines
+- [[theo (mxciv)]] — Universal & Misc · 24 lines
+- [[main (helloiamnotacheater)]] — Blox Strike · 10 lines
+
+## [[config-save]] (60)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · 2058 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · 1081 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[05_uelib (malachai-build)]] — Anime Piece · 582 lines
+- [[SaveManager (NoctaliaLua)]] — Universal & Misc · 537 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[ThemeManager (NoctaliaLua)]] — UI Libraries · 455 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[Recon (sinnerk)]] — Run a Restaurant · 409 lines
+- [[00_boot (sinnerk)]] — Run a Restaurant · 381 lines
+- [[SwangySaveManager (YoungSlaves)]] — Universal & Misc · 355 lines
+- [[SwangyThemeManager (YoungSlaves)]] — Universal & Misc · 306 lines
+- [[DumpTestv1 (FOXTROXHACKS)]] — Tools & Utilities · 288 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[docs (spook-py)]] — UI Libraries · 247 lines
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · 246 lines
+- [[60_main (sinnerk)]] — Run a Restaurant · 229 lines
+- [[DumpScripts (sinnerk)]] — Run a Restaurant · 229 lines
+- [[demo (xposn)]] — UI Libraries · 210 lines
+- [[main (rconsoIe2)]] — Universal & Misc · 207 lines
+- [[example (Shoobie-code)]] — UI Libraries · 197 lines
+- [[character_recovery_test (malachai-build)]] — Attack on Titan Revolution · 126 lines
+- [[human_skills_test (malachai-build)]] — Attack on Titan Revolution · 117 lines
+- [[Client (IceOfDeath)]] — Universal & Misc · 98 lines
+- [[loader (adorablewhale)]] — Tools & Utilities · 90 lines
+- [[fischhub (adorablewhale)]] — Fisch · 85 lines
+- [[grab_escape_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[portability_test (malachai-build)]] — Attack on Titan Revolution · 75 lines
+- [[lobby_entrypoint_test (malachai-build)]] — Attack on Titan Revolution · 63 lines
+- [[retry_screen_test (malachai-build)]] — Attack on Titan Revolution · 56 lines
+- [[refill_station_test (malachai-build)]] — Attack on Titan Revolution · 51 lines
+- [[menu_centering_test (malachai-build)]] — Attack on Titan Revolution · 46 lines
+- [[autoexec (malachai-build)]] — Attack on Titan Revolution · 27 lines
+- [[test_cloud_cadence (adorablewhale)]] — Examples & Tests · 25 lines
+
+## [[camera]] (57)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · 2058 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[library (catowice)]] — UI Libraries · 1572 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[tsc_tab (kx5qz)]] — Universal & Misc · 1374 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[Fisch (Feit67)]] — Fisch · 1076 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · 624 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[doors (menunn)]] — Doors · 513 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[00_boot (sinnerk)]] — Run a Restaurant · 381 lines
+- [[Main (lec1e)]] — Dead Rails · 355 lines
+- [[FireProximityPrompt (VantaHacker)]] — Universal & Misc · 350 lines
+- [[20_move (sinnerk)]] — Run a Restaurant · 318 lines
+- [[script (Z1xed)]] — Unknown Threat · 301 lines
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · 281 lines
+- [[tank-cheat-clean (InnerThoughtz-spec)]] — Tank game · 278 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · 208 lines
+- [[mm2 (functlogist)]] — Murder Mystery 2 · 189 lines
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 172 lines
+- [[15_input (sinnerk)]] — Run a Restaurant · 169 lines
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · 158 lines
+- [[Main (6Syrox6)]] — Emden · 140 lines
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[config (menunn)]] — Doors · 84 lines
+- [[menu_centering_test (malachai-build)]] — Attack on Titan Revolution · 46 lines
+
+## [[mouse-input]] (52)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Library (YoungSlaves)]] — UI Libraries · 2258 lines
+- [[PeggleLib (PEGGLE)]] — UI Libraries · 1760 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Ui Library (HeatRelax)]] — UI Libraries · 1257 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[Fisch (Feit67)]] — Fisch · 1076 lines
+- [[cold (peptise)]] — Gakuran · 1070 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · 662 lines
+- [[Cactuslib (GrodiCode)]] — UI Libraries · 588 lines
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 559 lines
+- [[aincrad_ui (9tmr)]] — UI Libraries · 525 lines
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · 425 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[KeepHaxx (zuxity)]] — UI Libraries · 417 lines
+- [[00_boot (sinnerk)]] — Run a Restaurant · 381 lines
+- [[40_ui (sinnerk)]] — Run a Restaurant · 310 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[15_input (sinnerk)]] — Run a Restaurant · 169 lines
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · 134 lines
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · 114 lines
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[AutoRoll (HexaHubScripts)]] — Hunty Zombie · 68 lines
+- [[AutoClicker (FOXTROXHACKS)]] — Universal & Misc · 56 lines
+- [[Click2UI (FOXTROXHACKS)]] — Universal & Misc · 50 lines
+- [[Click2Part (FOXTROXHACKS)]] — Universal & Misc · 49 lines
+- [[SimClick (FOXTROXHACKS)]] — Universal & Misc · 15 lines
+
+## [[autofarm]] (40)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[file (matchascriptz)]] — Anime Adventures · 346 lines
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · 251 lines
+- [[docs (spook-py)]] — UI Libraries · 247 lines
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · 246 lines
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · 197 lines
+- [[60_afq (malachai-build)]] — Anime Piece · 176 lines
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · 158 lines
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · 149 lines
+- [[AF_GUI (FOXTROXHACKS)]] — Evade · 148 lines
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · 134 lines
+- [[character_recovery_test (malachai-build)]] — Attack on Titan Revolution · 126 lines
+- [[Event_AutoFarm (FOXTROXHACKS)]] — Evade · 120 lines
+- [[human_skills_test (malachai-build)]] — Attack on Titan Revolution · 117 lines
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · 114 lines
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · 112 lines
+- [[10_ui (malachai-build)]] — Anime Piece · 100 lines
+- [[Arcane Loader (HeatRelax)]] — Boom Hood · 96 lines
+- [[EggHunt_AF (FOXTROXHACKS)]] — Duels · 86 lines
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[portability_test (malachai-build)]] — Attack on Titan Revolution · 75 lines
+- [[CrunchyButterEscape-WinAutofarm (FOXTROXHACKS)]] — Crunchy Butter Escape · 59 lines
+- [[AutoCollectEvent (FOXTROXHACKS)]] — Duels · 58 lines
+- [[DuelsFinalAF (FOXTROXHACKS)]] — Duels · 57 lines
+- [[autoexec (malachai-build)]] — Attack on Titan Revolution · 27 lines
+- [[90_main (malachai-build)]] — Anime Piece · 12 lines
+
+## [[json]] (38)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Library (NoctaliaLua)]] — UI Libraries · 9541 lines
+- [[insui (adorablewhale)]] — UI Libraries · 8131 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[MatchaUI (shystemcito)]] — UI Libraries · 3475 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2687 lines
+- [[loader (spook-py)]] — UI Libraries · 2549 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · 2058 lines
+- [[JDUI (rconsoIe2)]] — Universal & Misc · 1649 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · 1081 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[05_uelib (malachai-build)]] — Anime Piece · 582 lines
+- [[SaveManager (NoctaliaLua)]] — Universal & Misc · 537 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[ThemeManager (NoctaliaLua)]] — UI Libraries · 455 lines
+- [[00_boot (sinnerk)]] — Run a Restaurant · 381 lines
+- [[SwangySaveManager (YoungSlaves)]] — Universal & Misc · 355 lines
+- [[Example (NoctaliaLua)]] — UI Libraries · 332 lines
+- [[SwangyThemeManager (YoungSlaves)]] — Universal & Misc · 306 lines
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · 296 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[SaveManager (GeorgeRoblox)]] — Universal & Misc · 222 lines
+- [[main (rconsoIe2)]] — Universal & Misc · 207 lines
+- [[Client (IceOfDeath)]] — Universal & Misc · 98 lines
+- [[loader (adorablewhale)]] — Tools & Utilities · 90 lines
+- [[fischhub (adorablewhale)]] — Fisch · 85 lines
+- [[theo (mxciv)]] — Universal & Misc · 24 lines
+
+## [[memory]] (26)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · 3030 lines
+- [[VantaUI (VantaHacker)]] — Universal & Misc · 2582 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[FireProximityPrompt (VantaHacker)]] — Universal & Misc · 350 lines
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · 296 lines
+- [[MemoryExtended (GHDevsCheats)]] — Universal & Misc · 262 lines
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · 246 lines
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · 231 lines
+- [[main (PEGGLE)]] — Universal & Misc · 147 lines
+- [[character_recovery_test (malachai-build)]] — Attack on Titan Revolution · 126 lines
+- [[FFlagLoaderHARDCODED (notdqz)]] — Tools & Utilities · 124 lines
+- [[grab_escape_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+- [[PayloadHelper (HexaHubScripts)]] — Hunty Zombie · 59 lines
+- [[proximity (mxciv)]] — Universal & Misc · 34 lines
+
+## [[aimbot]] (21)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[library (xposn)]] — UI Libraries · 4854 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[AutoBard (Ryuu89)]] — Universal & Misc · 1206 lines
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · 1081 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · 425 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[Example (NoctaliaLua)]] — UI Libraries · 332 lines
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · 251 lines
+- [[stub (sinnerk)]] — Run a Restaurant · 251 lines
+- [[docs (spook-py)]] — UI Libraries · 247 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[demo (xposn)]] — UI Libraries · 210 lines
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · 208 lines
+- [[15_input (sinnerk)]] — Run a Restaurant · 169 lines
+- [[menu_input_test (malachai-build)]] — Attack on Titan Revolution · 85 lines
+
+## [[fly]] (18)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 2886 lines
+- [[anime_piece.full (malachai-build)]] — Anime Piece · 2507 lines
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · 2428 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[00_core (malachai-build)]] — Anime Piece · 1273 lines
+- [[Vfly (Aoruen)]] — Universal & Misc · 717 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · 205 lines
+- [[40_combat (malachai-build)]] — Anime Piece · 178 lines
+- [[60_afq (malachai-build)]] — Anime Piece · 176 lines
+- [[10_ui (malachai-build)]] — Anime Piece · 100 lines
+
+## [[tracers]] (17)
+
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[operation1 (XonistReal)]] — Universal & Misc · 2639 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[PeggleLib (PEGGLE)]] — UI Libraries · 1760 lines
+- [[library (catowice)]] — UI Libraries · 1572 lines
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · 1108 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · 624 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · 526 lines
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · 304 lines
+- [[script (Z1xed)]] — Unknown Threat · 301 lines
+- [[MemoryExtended (GHDevsCheats)]] — Universal & Misc · 262 lines
+- [[FF3_Ball_Tracker (AlphaDelta50)]] — Universal & Misc · 189 lines
+
+## [[anti-afk]] (12)
+
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · 979 lines
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · 722 lines
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · 597 lines
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · 251 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · 197 lines
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 172 lines
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · 149 lines
+
+## [[noclip]] (12)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · 3976 lines
+- [[evadegui (XonistReal)]] — Evade · 3600 lines
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · 2317 lines
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · 2316 lines
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · 1491 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[murdermystery2_autocandyfarm (cconstellation)]] — Murder Mystery 2 · 158 lines
+
+## [[speed]] (9)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · 5883 lines
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · 4454 lines
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · 4448 lines
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · 4447 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · 851 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · 281 lines
+
+## [[gc-editing]] (8)
+
+- [[DW (VantaHacker)]] — Dandy's World · 20298 lines
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[tsc_tab (kx5qz)]] — Universal & Misc · 1374 lines
+- [[Bedwars (rconsoIe2)]] — BedWars · 1087 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[FireProximityPrompt (VantaHacker)]] — Universal & Misc · 350 lines
+- [[FSSHaxx (zuxity)]] — UI Libraries · 149 lines
+
+## [[triggerbot]] (4)
+
+- [[main (ultravibecoderxtfo)]] — Rivals · 4235 lines
+- [[Example (NoctaliaLua)]] — UI Libraries · 332 lines
+- [[showcase (adorablewhale)]] — UI Libraries · 211 lines
+- [[demo (xposn)]] — UI Libraries · 210 lines
+
+## [[decompile]] (4)
+
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · 3390 lines
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[10_caps (sinnerk)]] — Run a Restaurant · 417 lines
+- [[DumpScripts (sinnerk)]] — Run a Restaurant · 229 lines
+
+## [[fflags]] (3)
+
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · 702 lines
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · 231 lines
+- [[FFlagLoaderHARDCODED (notdqz)]] — Tools & Utilities · 124 lines

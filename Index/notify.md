@@ -1,0 +1,108 @@
+# Feature: notify
+
+104 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[Library (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[insui (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · WhyMayko/Matcha-Scripts
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · JLUND-1/NotDoneYet_BSS_Matcha.LuaVM
+- [[MatchaUI (shystemcito)]] — UI Libraries · shystemcito/ForMatcha
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[VantaUI (VantaHacker)]] — Universal & Misc · VantaHacker/VantaH-Matcha
+- [[loader (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[anime_piece.full (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · XonistReal/matchamentality
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · tubbycatw-lang/matcha-mm2
+- [[Library (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[Library (GeorgeRoblox)]] — UI Libraries · GeorgeRoblox/MatchaUILib
+- [[matchalib (holasoywawijon-prog)]] — UI Libraries · holasoywawijon-prog/MatchaLib
+- [[JDUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[tsc_tab (kx5qz)]] — Universal & Misc · kx5qz/SRC-Ultimate-Script
+- [[00_core (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[Ui Library (HeatRelax)]] — UI Libraries · HeatRelax/Matcha-Scripts
+- [[AutoBard (Ryuu89)]] — Universal & Misc · Ryuu89/AutoBard
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[Bedwars (rconsoIe2)]] — BedWars · rconsoIe2/MatchaLuauVM
+- [[cold (peptise)]] — Gakuran · peptise/gakuran
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · Dem0nCut/Matcha-Utility
+- [[NovaUI (holasoywawijon-prog)]] — UI Libraries · holasoywawijon-prog/MatchaLib
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · Raizel122103/Domain
+- [[fire_elements-event (useraymi-afk)]] — Saber Simulator · useraymi-afk/saber-s-for-matcha
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[Vfly (Aoruen)]] — Universal & Misc · Aoruen/Matcha-Scripts
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[Cactuslib (GrodiCode)]] — UI Libraries · GrodiCode/MatchaUILIB
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 9tmr/chrome-hearts-ui
+- [[Main (lec1e) 2]] — Universal & Misc · lec1e/Matcha-Scripts
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[SaveManager (NoctaliaLua)]] — Universal & Misc · NoctaliaLua/MatchaLib
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — Universal & Misc · AlphaDelta50/Scripts
+- [[aincrad_ui (9tmr)]] — UI Libraries · 9tmr/aincrad-ui
+- [[doors (menunn)]] — Doors · menunn/MatchaScripts
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[ThemeManager (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[KeepHaxx (zuxity)]] — UI Libraries · zuxity/Roblox-Matcha-LUAVM-Scripting-Library
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[SwangySaveManager (YoungSlaves)]] — Universal & Misc · YoungSlaves/matchaUI
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[SwangyThemeManager (YoungSlaves)]] — Universal & Misc · YoungSlaves/matchaUI
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · ThaDeafaultBoi/Matcha-Scripts
+- [[DumpTestv1 (FOXTROXHACKS)]] — Tools & Utilities · FOXTROXHACKS/Matcha
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[TabService (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[AHA-R (mxciv)]] — Universal & Misc · mxciv/matcha-luau
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · shystemcito/ForMatcha
+- [[stub (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[docs (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[60_main (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[showcase (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[example (Shoobie-code)]] — UI Libraries · Shoobie-code/linoria-inspired
+- [[example (9tmr)]] — UI Libraries · 9tmr/aincrad-ui
+- [[example (9tmr) 2]] — UI Libraries · 9tmr/chrome-hearts-ui
+- [[DandysWorld (FOXTROXHACKS)]] — The Hollow · FOXTROXHACKS/Matcha
+- [[Autofarm (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[FSSHaxx (zuxity)]] — UI Libraries · zuxity/Roblox-Matcha-LUAVM-Scripting-Library
+- [[AF_GUI (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[Main (6Syrox6)]] — Emden · 6Syrox6/Emden-Roblox-Cheat-for-Matcha
+- [[SurviveTheKiler_CandyAF (FOXTROXHACKS)]] — Survive the Killer · FOXTROXHACKS/Matcha
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[FFlagLoaderHARDCODED (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[ui (menunn)]] — Doors · menunn/MatchaScripts
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · FOXTROXHACKS/Matcha
+- [[AOONI_Nightmare (FOXTROXHACKS)]] — The Hollow · FOXTROXHACKS/Matcha
+- [[99Nights (FOXTROXHACKS)]] — The Hollow · FOXTROXHACKS/Matcha
+- [[10_ui (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[sonoria (FOXTROXHACKS)]] — The Hollow · FOXTROXHACKS/Matcha
+- [[EggHunt_AF (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[config (menunn)]] — Doors · menunn/MatchaScripts
+- [[BeeTracker (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[CrunchyButterEscape-WinAutofarm (FOXTROXHACKS)]] — Crunchy Butter Escape · FOXTROXHACKS/Matcha
+- [[AutoCollectEvent (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[DuelsFinalAF (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[AntiFling (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[main (menunn)]] — Doors · menunn/MatchaScripts
+- [[proximity (mxciv)]] — Universal & Misc · mxciv/matcha-luau
+- [[Fallen_Mod_Detector (FOXTROXHACKS)]] — Fallen · FOXTROXHACKS/Matcha
+- [[90_main (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece

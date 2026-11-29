@@ -1,0 +1,50 @@
+# Universal & Misc
+
+46 readable scripts.
+
+- [[operation1 (XonistReal)]] — XonistReal/matchamentality · 2639 lines
+- [[VantaUI (VantaHacker)]] — VantaHacker/VantaH-Matcha · 2582 lines
+- [[PLGUI (functlogist)]] — functlogist/luau · 2056 lines
+- [[JDUI (rconsoIe2)]] — rconsoIe2/MatchaLuauVM · 1649 lines
+- [[tsc_tab (kx5qz)]] — kx5qz/SRC-Ultimate-Script · 1374 lines
+- [[AutoBard (Ryuu89)]] — Ryuu89/AutoBard · 1206 lines
+- [[RiseUI (rconsoIe2)]] — rconsoIe2/MatchaLuauVM · 1108 lines
+- [[Tween_Service (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 724 lines
+- [[Tween (HeatRelax)]] — HeatRelax/Matcha-Scripts · 718 lines
+- [[Vfly (Aoruen)]] — Aoruen/Matcha-Scripts · 717 lines
+- [[Main (lec1e) 2]] — lec1e/Matcha-Scripts · 558 lines
+- [[SaveManager (NoctaliaLua)]] — NoctaliaLua/MatchaLib · 537 lines
+- [[RSS_Ball_Tracker-Beta (AlphaDelta50)]] — AlphaDelta50/Scripts · 526 lines
+- [[Raycaster (NovexxDev)]] — NovexxDev/Raycaster · 460 lines
+- [[anti recoil (swagmasterdanklordthe4th)]] — swagmasterdanklordthe4th/basic-mtcha-anti · 425 lines
+- [[SwangySaveManager (YoungSlaves)]] — YoungSlaves/matchaUI · 355 lines
+- [[FireProximityPrompt (VantaHacker)]] — VantaHacker/VantaH-Matcha · 350 lines
+- [[SwangyThemeManager (YoungSlaves)]] — YoungSlaves/matchaUI · 306 lines
+- [[ARCHEMARA (ThaDeafaultBoi)]] — ThaDeafaultBoi/Matcha-Scripts · 304 lines
+- [[matcha spinbot (Asianicky7777)]] — Asianicky7777/matcha-spinbot · 296 lines
+- [[NotificationModule (HeatRelax)]] — HeatRelax/Matcha-Scripts · 281 lines
+- [[aha (mxciv)]] — mxciv/matcha-luau · 273 lines
+- [[AHA-R (mxciv)]] — mxciv/matcha-luau · 267 lines
+- [[MemoryExtended (GHDevsCheats)]] — GHDevsCheats/Matcha-Luau · 262 lines
+- [[SaveManager (GeorgeRoblox)]] — GeorgeRoblox/MatchaUILib · 222 lines
+- [[main (rconsoIe2)]] — rconsoIe2/MatchaLuauVM · 207 lines
+- [[ThemeManager (GeorgeRoblox)]] — GeorgeRoblox/MatchaUILib · 190 lines
+- [[FF3_Ball_Tracker (AlphaDelta50)]] — AlphaDelta50/Scripts · 189 lines
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — 1-u/Matcha-Roblox-Anti-AFK · 172 lines
+- [[main (PEGGLE)]] — PEGGLE/CFrameAndFlags · 147 lines
+- [[Client (IceOfDeath)]] — IceOfDeath/SoundModule · 98 lines
+- [[Universal (HeatRelax)]] — HeatRelax/Matcha-Scripts · 91 lines
+- [[havoc_npc (cconstellation)]] — cconstellation/MatchaScripts · 60 lines
+- [[AutoClicker (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 56 lines
+- [[Click2UI (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 50 lines
+- [[obf (InnerThoughtz-spec)]] — InnerThoughtz-spec/rblx-scripts · 50 lines
+- [[ObbyComplete (functlogist)]] — functlogist/luau · 50 lines
+- [[Click2Part (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 49 lines
+- [[proximity (mxciv)]] — mxciv/matcha-luau · 34 lines
+- [[chicken_farm (GHDevsCheats)]] — GHDevsCheats/Matcha-Luau · 30 lines
+- [[Auto_Collect (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 28 lines
+- [[theo (mxciv)]] — mxciv/matcha-luau · 24 lines
+- [[platfomr (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 17 lines
+- [[SimClick (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 15 lines
+- [[init (NoctaliaLua)]] — NoctaliaLua/MatchaLib · 5 lines
+- [[GetMousePos (FOXTROXHACKS)]] — FOXTROXHACKS/Matcha · 4 lines

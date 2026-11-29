@@ -1,0 +1,88 @@
+# Feature: http
+
+84 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[Library (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[insui (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · WhyMayko/Matcha-Scripts
+- [[library (xposn)]] — UI Libraries · xposn/Matcha-UI
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · FOXTROXHACKS/Matcha
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[main (ultravibecoderxtfo)]] — Rivals · ultravibecoderxtfo/lolcatMatchaRivals
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[anime_piece.full (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[MatchaUI (CottonCandiii)]] — UI Libraries · CottonCandiii/MatchaUi
+- [[JDUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[00_core (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[Bedwars (rconsoIe2)]] — BedWars · rconsoIe2/MatchaLuauVM
+- [[matchalibv2 (holasoywawijon-prog)]] — UI Libraries · holasoywawijon-prog/MatchaLib
+- [[cold (peptise)]] — Gakuran · peptise/gakuran
+- [[NovaUI (holasoywawijon-prog)]] — UI Libraries · holasoywawijon-prog/MatchaLib
+- [[fire_elements-event (useraymi-afk)]] — Saber Simulator · useraymi-afk/saber-s-for-matcha
+- [[Tween_Service (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
+- [[Vfly (Aoruen)]] — Universal & Misc · Aoruen/Matcha-Scripts
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[RunRestaurant_Matcha_v3 (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[05_uelib (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[Main (lec1e) 2]] — Universal & Misc · lec1e/Matcha-Scripts
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[doors (menunn)]] — Doors · menunn/MatchaScripts
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[Raycaster (NovexxDev)]] — Universal & Misc · NovexxDev/Raycaster
+- [[10_caps (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[KeepHaxx (zuxity)]] — UI Libraries · zuxity/Roblox-Matcha-LUAVM-Scripting-Library
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[Main (lec1e)]] — Dead Rails · lec1e/Matcha-Scripts
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[Example (NoctaliaLua)]] — UI Libraries · NoctaliaLua/MatchaLib
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[script (Z1xed)]] — Unknown Threat · Z1xed/Unknown-Threat-ESP
+- [[matcha spinbot (Asianicky7777)]] — Universal & Misc · Asianicky7777/matcha-spinbot
+- [[SwangyDemo (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[MemoryExtended (GHDevsCheats)]] — Universal & Misc · GHDevsCheats/Matcha-Luau
+- [[Build-A-Boat (shystemcito)]] — Build a Boat · shystemcito/ForMatcha
+- [[stub (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[docs (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[FFlagLoaderTest (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[showcase (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[demo (xposn)]] — UI Libraries · xposn/Matcha-UI
+- [[main (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[example (Shoobie-code)]] — UI Libraries · Shoobie-code/linoria-inspired
+- [[loader (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[FSSHaxx (zuxity)]] — UI Libraries · zuxity/Roblox-Matcha-LUAVM-Scripting-Library
+- [[Distrito auto generador (FOXTROXHACKS)]] — Dead by Daylight-likes (VD) · FOXTROXHACKS/Matcha
+- [[FFlagLoaderHARDCODED (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[Client (IceOfDeath)]] — Universal & Misc · IceOfDeath/SoundModule
+- [[Arcane Loader (HeatRelax)]] — Boom Hood · HeatRelax/Matcha-Scripts
+- [[loader (adorablewhale)]] — Tools & Utilities · adorablewhale/insui
+- [[fischhub (adorablewhale)]] — Fisch · adorablewhale/fischhub
+- [[register_utility_usage (PEGGLE)]] — Tools & Utilities · PEGGLE/utility-register
+- [[portability_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[lobby_entrypoint_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[PayloadHelper (HexaHubScripts)]] — Hunty Zombie · HexaHubScripts/MatchaScripts
+- [[AntiFling (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[main (menunn)]] — Doors · menunn/MatchaScripts
+- [[Loader (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[Main (matchascriptz)]] — Anime Adventures · matchascriptz/Matcha-Hubs-Anime-Adventure
+- [[proximity (mxciv)]] — Universal & Misc · mxciv/matcha-luau
+- [[Fallen_Mod_Detector (FOXTROXHACKS)]] — Fallen · FOXTROXHACKS/Matcha
+- [[autoexec (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[theo (mxciv)]] — Universal & Misc · mxciv/matcha-luau
+- [[main (helloiamnotacheater)]] — Blox Strike · helloiamnotacheater/supercoolscripts

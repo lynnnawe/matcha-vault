@@ -1,0 +1,88 @@
+# Feature: keybinds
+
+84 scripts use this.
+
+- [[DW (VantaHacker)]] — Dandy's World · VantaHacker/VantaH-Matcha
+- [[insui (adorablewhale)]] — UI Libraries · adorablewhale/insui
+- [[Galax-Dex (WhyMayko)]] — Tools & Utilities · WhyMayko/Matcha-Scripts
+- [[library (xposn)]] — UI Libraries · xposn/Matcha-UI
+- [[mm2testv1 (FOXTROXHACKS)]] — Examples & Tests · FOXTROXHACKS/Matcha
+- [[OneProtocol (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[MM2-AF (FOXTROXHACKS)]] — Murder Mystery 2 · FOXTROXHACKS/Matcha
+- [[main (ultravibecoderxtfo)]] — Rivals · ultravibecoderxtfo/lolcatMatchaRivals
+- [[BSSMLVM (JLUND-1)]] — Bee Swarm Simulator · JLUND-1/NotDoneYet_BSS_Matcha.LuaVM
+- [[evadegui (XonistReal)]] — Evade · XonistReal/matchamentality
+- [[MatchaUI (shystemcito)]] — UI Libraries · shystemcito/ForMatcha
+- [[RunRestaurant (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[autofarm_normal (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[standalone-example (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[Polarize (hodvfjcdssdcijjoids-dot)]] — UI Libraries · hodvfjcdssdcijjoids-dot/polarize
+- [[operation1 (XonistReal)]] — Universal & Misc · XonistReal/matchamentality
+- [[VantaUI (VantaHacker)]] — Universal & Misc · VantaHacker/VantaH-Matcha
+- [[loader (spook-py)]] — UI Libraries · spook-py/Ghost-UI-Lib
+- [[anime_piece.full (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[BloxMatchaHub (Osculord)]] — Blox Fruits · Osculord/BloxMatchaHub
+- [[mm2_autofarm (XonistReal)]] — Murder Mystery 2 · XonistReal/matchamentality
+- [[mm2 (tubbycatw-lang)]] — Murder Mystery 2 · tubbycatw-lang/matcha-mm2
+- [[Library (YoungSlaves)]] — UI Libraries · YoungSlaves/matchaUI
+- [[PLGUI (functlogist)]] — Universal & Misc · functlogist/luau
+- [[PeggleLib (PEGGLE)]] — UI Libraries · PEGGLE/PeggleUI
+- [[JDUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[library (catowice)]] — UI Libraries · catowice/p
+- [[SailorPiece (shystemcito)]] — Tools & Utilities · shystemcito/ForMatcha
+- [[00_core (malachai-build)]] — Anime Piece · malachai-build/matcha-animepiece
+- [[Ui Library (HeatRelax)]] — UI Libraries · HeatRelax/Matcha-Scripts
+- [[AutoBard (Ryuu89)]] — Universal & Misc · Ryuu89/AutoBard
+- [[RiseUI (rconsoIe2)]] — Universal & Misc · rconsoIe2/MatchaLuauVM
+- [[Fisch (Feit67)]] — Fisch · Feit67/Fisch
+- [[cold (peptise)]] — Gakuran · peptise/gakuran
+- [[matcha_utility (Dem0nCut)]] — Tools & Utilities · Dem0nCut/Matcha-Utility
+- [[DOMAIN (Raizel122103)]] — Blox Fruits · Raizel122103/Domain
+- [[Test_Code_AM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[Vfly (Aoruen)]] — Universal & Misc · Aoruen/Matcha-Scripts
+- [[all matcha codeing (notdqz)]] — Tools & Utilities · notdqz/Matcha-FFlag-Loader
+- [[bl-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[BridgerWestern (PEGGLE)]] — Bridger Western · PEGGLE/Bridger-Western
+- [[rbbar3 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbbar2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[chrome_hearts_ui (9tmr)]] — UI Libraries · 9tmr/chrome-hearts-ui
+- [[rb2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[aincrad_ui (9tmr)]] — UI Libraries · 9tmr/aincrad-ui
+- [[rbadaptive (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[mtc4-overlay (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[anti recoil (swagmasterdanklordthe4th)]] — Universal & Misc · swagmasterdanklordthe4th/basic-mtcha-anti
+- [[10_caps (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[rbhold2 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5w5 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbhold (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbpeak (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbg (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5w5-autogreen (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rbfloor (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb5final (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[rb4 (InnerThoughtz-spec)]] — RB World (basketball) · InnerThoughtz-spec/rblx-scripts
+- [[40_ui (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[ARCHEMARA (ThaDeafaultBoi)]] — Universal & Misc · ThaDeafaultBoi/Matcha-Scripts
+- [[12_keymap (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[stub (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[hud_reload_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[Aimbot Library (HeatRelax)]] — UI Libraries · HeatRelax/Matcha-Scripts
+- [[AdminAF-ADM (FOXTROXHACKS)]] — Adopt Me · FOXTROXHACKS/Matcha
+- [[DandysWorld (FOXTROXHACKS)]] — The Hollow · FOXTROXHACKS/Matcha
+- [[AntiAFK_Matcha_Roblox_RightCTRL (1-u)]] — Universal & Misc · 1-u/Matcha-Roblox-Anti-AFK
+- [[15_input (sinnerk)]] — Run a Restaurant · sinnerk/run-restaurant-matcha
+- [[EvadeAF (FOXTROXHACKS)]] — Evade · FOXTROXHACKS/Matcha
+- [[DuelsAutoQueue (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[Distrito auto generador (FOXTROXHACKS)]] — Dead by Daylight-likes (VD) · FOXTROXHACKS/Matcha
+- [[character_recovery_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[human_skills_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[personal_event_autofarm (FOXTROXHACKS)]] — Duels · FOXTROXHACKS/Matcha
+- [[ChestAutofarm (FOXTROXHACKS)]] — HK Cafe · FOXTROXHACKS/Matcha
+- [[AOONI_Nightmare (FOXTROXHACKS)]] — The Hollow · FOXTROXHACKS/Matcha
+- [[grab_escape_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[AutoClicker (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
+- [[retry_screen_test (malachai-build)]] — Attack on Titan Revolution · malachai-build/aotr-farm
+- [[Click2UI (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
+- [[Click2Part (FOXTROXHACKS)]] — Universal & Misc · FOXTROXHACKS/Matcha
